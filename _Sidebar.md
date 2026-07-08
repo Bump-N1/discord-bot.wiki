@@ -1,16 +1,16 @@
 ## discord-bot
 
-- [Home](./Home.md)
-- [コマンド一覧](./コマンド一覧.md)
+- [[Home]]
+- [[コマンド一覧]]
 
 ## 機能
 
-- [募集](./募集.md)
-- [戦績確認](./戦績確認.md)
-- [ARK](./ARK.md)
-- [PoE2相場](./PoE2相場.md)
+- [[募集]]
+- [[戦績確認]]
+- [[ARK]]
+- [[PoE2相場]]
 
-## 運用
+## 周辺機能
 
-- [Cloudflare Workers](./Cloudflare-Workers.md)
-- [運用](./運用.md)
+- [[Cloudflare Workers|Cloudflare-Workers]]
+- [[運用]]
