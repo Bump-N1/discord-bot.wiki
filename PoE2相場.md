@@ -15,12 +15,12 @@ PoE2の相場画像をDiscordへ投稿します。
 開始時に現在取得できる最新画像を投稿し、その後は設定した頻度で投稿します。
 表示アイテムが未設定の場合は開始できません。
 
-## `/poe2-market-edit`
+## `/poe2-edit`
 
 相場画像に表示するアイテムと投稿頻度をWeb画面で設定します。
 
 ```text
-/poe2-market-edit
+/poe2-edit
 ```
 
 設定はDiscordサーバー内で共通です。
@@ -76,13 +76,13 @@ Web画面ではゲーム内の交換カテゴリ順に近い形で選択でき�
 
 ## 相場取得
 
-`POE2_MARKET_PROVIDER=auto` の場合は、公式認証情報がない間は申請不要の `poe.ninja` から暫定相場を取得します。
+`POE2_MARKET_PROVIDER=auto` の場合は、公式認証情報がない間は申請不要の `poe.ninja` から相場を取得します。
 認証情報を設定すると公式APIを使用します。
 
 | 設定 | 内容 |
 | --- | --- |
-| `auto` | 公式認証情報があれば公式API、なければ暫定取得 |
-| `poe-ninja` | 暫定取得に固定 |
+| `auto` | 公式認証情報があれば公式API、なければ `poe.ninja` で取得 |
+| `poe-ninja` | `poe.ninja` で取得 |
 | `official` | 公式Currency Exchange APIに固定 |
 
 `POE2_LEAGUE=auto` または未指定の場合は、現在開催中のPoE2新リーグを自動で取得対象にします。
