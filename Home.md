@@ -12,7 +12,7 @@ READMEは概要だけにして、詳しい使い方・運用手順・注意点�
 | [[戦績確認]] | LoL / OWの戦績確認 |
 | [[ARK]] | ARKサーバー案内、設定変更、再起動、バックアップ |
 | [[PoE2相場]] | PoE2相場画像、表示アイテム編集、定期投稿 |
-| [[Cloudflare Workers|Cloudflare-Workers]] | パッチノート・メンテナンス通知Worker |
+| [Cloudflare Workers](https://github.com/Bump-N1/discord-bot/wiki/Cloudflare-Workers) | パッチノート・メンテナンス通知Worker |
 | [[運用]] | ローカル起動、Oracle Cloud、PM2、環境変数の見方 |
 
 ## 機能マップ
@@ -23,7 +23,7 @@ READMEは概要だけにして、詳しい使い方・運用手順・注意点�
 | 戦績 | LoL / OWの戦績をAPIから取得してEmbed表示する | [[戦績確認]] |
 | ARK | Nitradoサーバーの状態確認、設定編集、バックアップを行う | [[ARK]] |
 | PoE2 | 選択したアイテムの相場画像を定期投稿する | [[PoE2相場]] |
-| 通知Worker | ゲーム公式ニュースの更新をDiscordへ通知する | [[Cloudflare Workers|Cloudflare-Workers]] |
+| 通知Worker | ゲーム公式ニュースの更新をDiscordへ通知する | [Cloudflare Workers](https://github.com/Bump-N1/discord-bot/wiki/Cloudflare-Workers) |
 
 ## 設計方針
 

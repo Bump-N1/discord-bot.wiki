@@ -12,5 +12,5 @@
 
 ## 周辺機能
 
-- [[Cloudflare Workers|Cloudflare-Workers]]
+- [Cloudflare Workers](https://github.com/Bump-N1/discord-bot/wiki/Cloudflare-Workers)
 - [[運用]]
