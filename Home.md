@@ -14,6 +14,7 @@ READMEは概要だけにして、詳しい使い方・運用手順・注意点�
 | [[PoE2相場]] | PoE2相場画像、表示アイテム編集、定期投稿 |
 | [Cloudflare Workers](https://github.com/Bump-N1/discord-bot/wiki/Cloudflare-Workers) | パッチノート・メンテナンス通知Worker |
 | [[運用]] | ローカル起動、Oracle Cloud、PM2、環境変数の見方 |
+| [[開発]] | テスト、CI、PR前の確認 |
 
 ## 機能マップ
 
@@ -24,6 +25,7 @@ READMEは概要だけにして、詳しい使い方・運用手順・注意点�
 | ARK | Nitradoサーバーの状態確認、設定編集、バックアップを行う | [[ARK]] |
 | PoE2 | 選択したアイテムの相場画像を定期投稿する | [[PoE2相場]] |
 | 通知Worker | ゲーム公式ニュースの更新をDiscordへ通知する | [Cloudflare Workers](https://github.com/Bump-N1/discord-bot/wiki/Cloudflare-Workers) |
+| 開発基盤 | PR時にBotテストとWorker dry-runを自動実行する | [[開発]] |
 
 ## 設計方針
 

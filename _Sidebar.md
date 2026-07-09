@@ -14,3 +14,4 @@
 
 - [Cloudflare Workers](https://github.com/Bump-N1/discord-bot/wiki/Cloudflare-Workers)
 - [[運用]]
+- [[開発]]
