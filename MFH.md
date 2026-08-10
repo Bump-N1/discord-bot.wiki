@@ -14,13 +14,13 @@ Mistfall HunterのGameDBを参照して、装備・スキル・タレント・�
 装備名、スキル名、クラス名、レアリティ、カテゴリなどで検索します。
 
 ```text
-/mfh-search keyword:Serpent
+/mfh-search keyword:短剣
 ```
 
 カテゴリを絞る場合。
 
 ```text
-/mfh-search keyword:Dagger category:武器
+/mfh-search keyword:蛇の囁き category:武器
 ```
 
 ## `/mfh-item`
@@ -44,7 +44,25 @@ Mistfall HunterのGameDBを参照して、装備・スキル・タレント・�
 ## 表記
 
 Botの項目名、カテゴリ、レアリティ、主要クラス名などは日本語で表示します。
-GameDB側に日本語名が無いデータ名や説明文は英語のまま表示します。
+ローカル辞書がある場合は、GameDB側の英語名に日本語名と別名を紐付けて検索・表示します。
+辞書に無いデータ名や説明文はGameDBの表記をそのまま表示します。
+
+## 日本語検索
+
+ゲーム本体に含まれるローカライズJSONを抽出できる場合、以下のファイルを作成すると日本語名で検索しやすくなります。
+
+```text
+data/mfh-localization.local.json
+```
+
+抽出済みJSONから生成する場合。
+
+```powershell
+npm run mfh:build-localization -- --input "D:\Game\Steam\steamapps\common\Mistfall Hunter" --output data/mfh-localization.local.json
+```
+
+`MFH_LOCALIZATION_PATH` を指定すると、別の場所に置いた辞書も読み込めます。
+ゲーム本文由来の辞書はGit管理外に置き、リポジトリへ含めません。
 
 ## データ取得
 
@@ -54,4 +72,4 @@ GameDB側に日本語名が無いデータ名や説明文は英語のまま表�
 ## 注意点
 
 - GameDB側のHTML構造が大きく変わると取得できなくなる可能性があります。
-- 日本語の正式名称が取得できるデータソースが見つかった場合は、後から表示名を差し替えできます。
+- pak / IoStoreからの抽出自体はBotでは行いません。FModelなどで取り出したJSONを変換して使います。
