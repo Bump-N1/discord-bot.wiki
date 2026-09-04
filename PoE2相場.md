@@ -77,14 +77,14 @@ Web画面ではゲーム内の交換カテゴリ順に近い形で選択でき�
 
 ## 相場取得
 
-`POE2_MARKET_PROVIDER=auto` の場合は、公式認証情報がない間は申請不要の `poe.ninja` から相場を取得します。
-認証情報を設定すると公式APIを使用します。
+商品一覧はGGG公式の日本語Tradeデータから取得します。価格はまず公式Currency Exchange CDNの確定時間帯から取得し、公式側で価格が欠けている商品だけ `poe.ninja` のデータで補完します。
 
-| 設定 | 内容 |
-| --- | --- |
-| `auto` | 公式認証情報があれば公式API、なければ `poe.ninja` で取得 |
-| `poe-ninja` | `poe.ninja` で取得 |
-| `official` | 公式Currency Exchange APIに固定 |
+| 環境変数 | 内容 | 初期値 |
+| --- | --- | --- |
+| `POE2_LEAGUE` | 対象リーグ。`auto` の場合は現在のリーグを自動判定 | `auto` |
+| `POE2_REALM` | 対象プラットフォーム。`poe2` / `xbox` / `sony` | `poe2` |
+| `POE2_USER_AGENT` | 取得先へ送る識別用User-Agent。必須 | なし |
+| `POE2_MARKET_MONITOR_INTERVAL_MS` | 定期投稿の確認間隔（ミリ秒） | `300000` |
+| `POE2_MARKET_LOOKBACK_HOURS` | 公式履歴を遡る時間数 | `24` |
 
-`POE2_LEAGUE=auto` または未指定の場合は、現在開催中のPoE2新リーグを自動で取得対象にします。
-特定リーグに固定する場合のみ、`POE2_LEAGUE` にリーグ名を指定します。
+公式APIのOAuthクライアントやアクセストークンは使用しません。外部取得先の一時障害や価格データの欠損時は、該当する価格だけ `取引なし` と表示されることがあります。
