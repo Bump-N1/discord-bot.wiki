@@ -11,8 +11,8 @@ READMEは概要だけにして、詳しい使い方・運用手順・注意点�
 | [[募集]] | FF14 / LoL / OWの募集作成とWeb操作 |
 | [[戦績確認]] | LoL / OWの戦績確認 |
 | [[ARK]] | ARKサーバーの案内、設定変更、再起動、バックアップ |
-| [[PoE2相場]] | PoE2相場画像、表示アイテム編集、定期投稿 |
-| [[MFH]] | Mistfall HunterのGameDB検索 |
+| [PoE2](https://github.com/Bump-N1/discord-bot/wiki/PoE2) | PoE2の価格画像、表示アイテム編集、定期投稿 |
+| [Mistfall Hunter](https://github.com/Bump-N1/discord-bot/wiki/Mistfall-Hunter) | Mistfall HunterのGameDB検索 |
 | [Cloudflare Workers](https://github.com/Bump-N1/discord-bot/wiki/Cloudflare-Workers) | パッチノート・メンテナンス通知Worker |
 | [[運用]] | ローカル起動、Oracle Cloud、PM2、環境変数 |
 | [[開発]] | テスト、CI、PR前の確認 |
@@ -24,8 +24,8 @@ READMEは概要だけにして、詳しい使い方・運用手順・注意点�
 | 募集 | Discord投稿とWeb画面で参加者を自動編成する | [[募集]] |
 | 戦績 | LoL / OWの戦績をAPIから取得してEmbed表示する | [[戦績確認]] |
 | ARK | Nitradoサーバーの状態確認、設定編集、再起動、バックアップを行う | [[ARK]] |
-| PoE2 | 選択したアイテムの相場画像を定期投稿する | [[PoE2相場]] |
-| MFH | Mistfall Hunterの装備・スキル・アイテムなどを検索する | [[MFH]] |
+| PoE2 | 選択したアイテムの価格画像を定期投稿する | [PoE2](https://github.com/Bump-N1/discord-bot/wiki/PoE2) |
+| Mistfall Hunter | Mistfall Hunterの装備・スキル・アイテムなどを検索する | [Mistfall Hunter](https://github.com/Bump-N1/discord-bot/wiki/Mistfall-Hunter) |
 | 通知Worker | ゲーム公式ニュースの更新をDiscordへ通知する | [Cloudflare Workers](https://github.com/Bump-N1/discord-bot/wiki/Cloudflare-Workers) |
 | 開発基盤 | PR時にBotテストとWorker dry-runを自動実行する | [[開発]] |
 

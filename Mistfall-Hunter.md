@@ -1,4 +1,4 @@
-# MFH
+# Mistfall Hunter
 
 Mistfall HunterのGameDBを参照して、装備・スキル・タレント・アイテムなどをDiscordから検索できます。
 
@@ -6,8 +6,8 @@ Mistfall HunterのGameDBを参照して、装備・スキル・タレント・�
 
 | コマンド | 用途 | 主な引数 |
 | --- | --- | --- |
-| `/mfh-search` | MFHのデータをキーワード検索する | `keyword`, `category` |
-| `/mfh-item` | 指定したデータの詳細を表示する | `name` |
+| `/mfh-search` | Mistfall Hunterのデータをキーワード検索する | `keyword`, `category` |
+| `/mfh-item` | 指定したMistfall Hunterデータの詳細を表示する | `name` |
 
 ## `/mfh-search`
 
